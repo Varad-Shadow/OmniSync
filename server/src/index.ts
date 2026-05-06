@@ -6,9 +6,9 @@ import { ApolloServer } from '@apollo/server';
 import { expressMiddleware } from '@apollo/server/express4';
 import { ApolloServerPluginDrainHttpServer } from '@apollo/server/plugin/drainHttpServer';
 import jwt from 'jsonwebtoken';
-import { typeDefs } from './graphql/typeDefs.js';
-import { resolvers } from './graphql/resolvers/index.js';
-import { imageProcessorMiddleware } from './serverless/imageProcessor.js';
+import { typeDefs } from './graphql/typeDefs';
+import { resolvers } from './graphql/resolvers/index';
+import { imageProcessorMiddleware } from './serverless/imageProcessor';
 import * as Sentry from '@sentry/node';
 
 // Initialize Monitoring

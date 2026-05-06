@@ -116,8 +116,8 @@ const seedArtworkId = uuidv4();
 
 usersDb.set(seedUserId, {
   id: seedUserId,
-  username: 'omnisync_demo',
-  passwordHash: bcrypt.hashSync('Demo@1234', 10),
+  username: 'admin@omnisync.com',
+  passwordHash: bcrypt.hashSync('Admin@1234', 10),
   createdAt: new Date('2024-01-01T00:00:00Z'),
   updatedAt: new Date('2024-01-01T00:00:00Z'),
 });
@@ -125,8 +125,8 @@ usersDb.set(seedUserId, {
 profilesDb.set(seedUserId, {
   id: seedProfileId,
   userId: seedUserId,
-  displayName: 'OmniSync Demo Artist',
-  bio: 'Exploring the intersection of art and technology.',
+  displayName: 'Admin User',
+  bio: 'Platform Administrator',
   avatarUrl: null,
   websiteUrl: 'https://omnisync.io',
   socialLinks: [{ platform: 'twitter', url: 'https://twitter.com/omnisync' }],
